@@ -35,4 +35,5 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <catalogs>Catalog.Сотрудники</catalogs>
 </mdclass:Configuration>
